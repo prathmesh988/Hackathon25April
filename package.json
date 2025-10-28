@@ -3,8 +3,8 @@
   "private": false,
   "type": "module",
   "scripts": {
-    "build": "turbo build",
-    "dev": "turbo dev",
+    "build": "node init && turbo build",
+    "dev": "node init && turbo dev",
     "prepare": "husky"
   },
   "devDependencies": {
